@@ -2,12 +2,12 @@
 <style>
 *{box-sizing:border-box}body{margin:auto;background:#faf7ef;color:#202e27;font:15px/1.55 -apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo',sans-serif;max-width:1060px;padding:0 22px 50px;word-break:keep-all}header,nav,.row,.bar{display:flex;align-items:center;justify-content:space-between;gap:8px}header{height:82px}strong{font:bold 21px Georgia;letter-spacing:-1px}strong svg{vertical-align:middle;margin-right:8px}button,input,textarea,select{font:inherit;color:inherit;border:1px solid #d8d9cf;background:#fffdf8;border-radius:14px;padding:11px 15px;max-width:100%}button{cursor:pointer;font-weight:650;min-height:44px}button:hover{border-color:#24634c}nav button{border:none;background:none;border-radius:50px}button.active,.primary{background:#173e31;color:white}h1,h2,p{margin:0}h1{font-size:clamp(26px,4vw,42px);line-height:1.18;letter-spacing:-.05em;margin:13px 0}h2{font-size:19px;letter-spacing:-.04em;margin:24px 0 13px}small,.note{font-size:13px;color:#626c63;font-weight:400}.hero{display:grid;grid-template-columns:1.2fr 1fr;background:#f3d5c6;border-radius:26px;overflow:hidden}.intro{padding:32px;align-self:center}.hero img{width:100%;height:100%;min-height:220px;object-fit:cover;position:absolute;object-position:50% 42%}.cover{position:relative}.intro button{border:0;border-radius:100px;margin-top:18px;background:#fff9ed;padding:10px 19px}.label,b{font-size:12px;letter-spacing:1.8px;font-weight:750;color:#8c4228}.cats{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}.cats button{display:grid;justify-items:center;padding:10px 0;position:relative}.cats svg{width:65px}.cats [aria-pressed=true]{background:#e4efdf;border-color:#326249;box-shadow:inset 0 0 0 1px #326249}.cats i{font:700 11px/20px sans-serif;border-radius:50%;background:#21523e;color:white;width:20px;position:absolute;right:5px;top:5px}.cats i:empty{display:none}.grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.panel{padding-bottom:14px}label,select,input,textarea{display:block;width:100%}textarea,input,select{font-size:16px}label{margin:12px 0 5px;font-weight:650;font-size:14px}.primary{width:100%;padding:15px;font-size:17px;border:none;margin-top:12px}.row{flex-wrap:wrap}.bar{flex-wrap:wrap;justify-content:flex-start;margin:15px 0}.bar button{font-size:14px}article{padding:17px 0;border-top:1px solid #dcd8cd}article textarea{margin:10px 0;resize:vertical}article b{color:#236046}.note{margin-top:8px}.screen{width:min(100%,45vh);margin:auto;position:relative}.screen img{width:100%;display:block;border-radius:16px;aspect-ratio:9/16}.screen span{position:absolute;top:14px;left:14px;padding:4px 12px;background:#13261ec9;color:white;border-radius:20px}.strip{display:grid;grid-template-columns:repeat(8,1fr);gap:5px;margin:12px auto;max-width:500px}.strip button{padding:0;overflow:hidden;border-radius:7px}.strip img{width:100%;display:block}.strip .now{outline:3px solid #b24c21}.center{text-align:center}.center .row{max-width:400px;margin:10px auto}#toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:#182c24;color:white;padding:12px 20px;border-radius:15px;width:max-content;max-width:92vw;z-index:4}footer{margin-top:25px;border-top:1px solid #ddd8ce;padding:18px 0;font-size:12px;color:#64675d}summary{cursor:pointer}details p{margin-top:10px;white-space:pre-wrap}
 @media(max-width:720px){body{padding:0 15px 36px}header{height:auto;display:block;text-align:center;padding:15px 0 12px}nav{margin-top:10px;gap:0}nav button{padding:7px 11px;flex:1;font-size:14px}.hero{grid-template-columns:54% 46%;border-radius:19px}.intro{padding:18px 0 18px 16px}.intro button{font-size:13px;padding:8px 13px;margin-top:12px}.label{font-size:10px;letter-spacing:1px}.hero p{font-size:12px}.hero img{min-height:0}.grid{display:block}.cats{gap:5px}.cats svg{width:min(13vw,64px)}.cats button{font-size:14px}.cats i{right:1px;top:1px;width:16px;line-height:16px}.panel{padding:0}h2{margin-top:19px}h1{font-size:clamp(21px,6.2vw,30px)}}
-</style>
+.days{display:grid;grid-template-columns:32px minmax(0,1fr) 32px 45px 65px;gap:4px;margin:10px 0}.days>*{min-width:0;padding:4px 1px;font-size:14px;text-align:center}.days button:disabled{opacity:.35}#dailyLabel{letter-spacing:0;color:#994222;font-size:15px}.grid>*{min-width:0}#count{font-size:12px}#story{padding-left:8px}#summary{min-height:21px}@media(max-width:365px){.days{grid-template-columns:28px minmax(0,1fr) 28px 42px 58px}.days>*{font-size:12px}}</style>
 <header><strong><svg width="34" height="34" viewBox="0 0 40 40"><path fill="#204631" d="M3 22L5 3 15 10Q20 9 25 10L35 3 37 22C40 43 0 43 3 22"/><path stroke="#fff" stroke-width="3" stroke-linecap="round" d="M13 20v3m14-3v3"/></svg>MY CAT STUDIO</strong><nav><button onclick="go(0)">제작실</button><button onclick="go(1)">작품 감상</button><button onclick="go(2)">내 보관함</button></nav></header>
 <main>
 <section><div class="hero"><div class="intro"><div class="label">FEATURED · 01</div><h1>인생 네 컷,<br>누구 인생인데?</h1><p>모찌와 설희의 셀프 사진관 데이트</p><button onclick="go(1);play()">▶　15초 감상하기</button></div><div class="cover"><img id="poster" alt="아이보리 카디건을 입은 설희와 네이비 니트 차림의 모찌"></div></div>
 <div class="grid"><div class="panel"><h2>01　주인공 선택</h2><div class="cats" id="cast"></div><p class="note" id="roles"></p><p class="note">교체하려면 선택한 고양이를 한 번 더 눌러 주세요.</p></div>
-<div class="panel"><h2>02　이야기 선택</h2><select id="story" aria-label="이야기"></select><p class="note" id="summary"></p><label for="idea">연출 메모 <small>선택</small></label><input id="idea" maxlength="120" placeholder="예) 파스텔톤 소품과 따뜻한 역광"></div></div>
+<div class="panel"><h2>02　이야기 선택</h2><div class="row"><b id="dailyLabel"></b><small id="count"></small></div><div class="days"><button id="older" onclick="showDate(current-1)" aria-label="이전 이야기">‹</button><input id="when" aria-label="발행일" type="date" min="2026-12-21"><button id="newer" onclick="showDate(current+1)" aria-label="다음 이야기">›</button><button onclick="showDate(today)">오늘</button><button onclick="showDate(-1)">기본 3편</button></div><select id="story" aria-label="이야기"></select><p class="note" id="summary"></p><label for="idea">연출 메모 <small>선택</small></label><input id="idea" maxlength="120" placeholder="예) 파스텔톤 소품과 따뜻한 역광"></div></div>
 <button class="primary" onclick="make()">16컷 제작안 만들기　→</button><p class="note center">15초 · 9:16 · 장면별 이미지 프롬프트와 효과음 제공</p></section>
 <section class="center" hidden><h2>인생 네 컷, 누구 인생인데?</h2><div class="screen"><img id="frame"><span id="num"></span></div><div class="row"><button onclick="step(-1)">‹ 이전</button><button id="play" class="active" onclick="play()">▶ 재생</button><button onclick="step(1)">다음 ›</button></div><p id="caption"></p><div class="strip" id="strip"></div><small>8컷 사진 작품 · 무음 · 좌우로 넘기기</small><br><button class="primary" onclick="go(0)">내 이야기 만들기</button></section>
 <section hidden><h2>내 보관함</h2><p>이 브라우저에 저장한 제작안만 보여요.</p><div id="shelf"></div></section>
@@ -31,9 +31,78 @@ let b=btn('',()=>{if(chosen.includes(i))chosen=chosen.filter(j=>j!==i);else if(c
 let fur=['#fff','#efcfab','#eda256','#fff8ec','#aaaeb4'][i],patch=['','<ellipse cx="36" cy="36" rx="20" ry="17" fill="#70483b"/>','<path d="M27 13l3 11 4-12 4 12 6-12" fill="#aa5327"/>','<path d="M14 11Q29 8 33 19L19 36Z" fill="#dd8d42"/><path d="M45 12L57 9 60 36 40 25Z" fill="#544640"/>',''][i];
 b.innerHTML='<svg viewBox="0 0 72 62" aria-hidden="true"><path d="M9 31L10 5Q14 3 25 14Q36 10 47 14Q61 2 62 6L63 31C72 67 0 67 9 31Z" fill="'+fur+'" stroke="#665346" stroke-width="1.4"/>'+patch+'<g fill="#192c31" stroke="'+(i<2?'#6fb0db':'#d5ac6c')+'" stroke-width="2"><circle cx="24" cy="34" r="6"/><circle cx="48" cy="34" r="6"/></g><path d="M33 40h6l-3 4z" fill="#d78079"/><path d="M30 45q3 3 6-1 4 4 6 1" fill="none" stroke="#543b30"/></svg>'+name+'<i aria-hidden="true">'+(chosen.indexOf(i)+1||'')+'</i>';b.setAttribute('aria-pressed',chosen.includes(i));return b}));
 $('roles').textContent='주연  '+(names[chosen[0]]||'선택')+'　·　파트너  '+(names[chosen[1]]||'선택')}
-stories.forEach((s,i)=>$('story').add(new Option(s[0],i)));$('story').onchange=()=>$('summary').textContent=stories[$('story').value][2];$('story').onchange();
+const originals=stories.slice();
+const launch=[
+['범인은 리모컨','크림색 소파가 놓인 거실','둘이 꼼짝도 안 했는데 TV 채널이 계속 바뀐다.','축구 중계가 갑자기 물고기 영상으로 바뀐다|A가 소파에서 벌떡 일어난다|B가 빈 앞발을 들어 보인다|화면에 다시 축구장이 나온다|A가 쿠션 밑을 뒤진다|B가 소파 밑을 살핀다|화면이 또 수족관으로 바뀐다|둘의 눈이 물고기를 따라간다|A가 의심스레 B의 꼬리를 본다|꼬리가 내려가는 순간 만화가 시작된다|A가 꼬리 끝을 살짝 든다|꼬리 밑에 리모컨이 드러난다|B가 꼬리로 버튼을 톡 누른다|다시 물고기 영상이 나온다|A가 팝콘 통을 끌어안고 자리를 잡는다|두 고양이 꼬리가 리모컨 위에서 채널 쟁탈전을 벌인다','휘슬|퐁|사락|함성|부스럭|슥|첨벙|뽀글|두둥|딸깍|스윽|띵|톡|첨벙|바삭|딸깍 두 번'],
+['눈사람이 살쪘다','눈 덮인 마당','작은 눈사람에게 목도리를 둘러 주러 간 사이 배가 두 배로 불어났다.','눈사람 배가 움찔한다|A가 눈덩이를 굴린다|B가 작은 눈덩이를 위에 얹는다|A가 당근 코를 꽂는다|B가 나뭇가지 팔을 달아 준다|둘이 빨간 목도리를 가지러 뛰어간다|나무 뒤로 하얀 귀가 번쩍인다|목도리를 든 둘이 돌아온다|눈사람 배가 아까보다 커졌다|A가 배에 붙은 작은 발자국을 본다|B가 목도리 끝으로 배를 간질인다|배에서 긴 귀 두 개가 솟는다|하얀 토끼가 몸을 일으킨다|당근 코를 들고 달아나는 토끼|A와 B가 코 없는 눈사람을 바라본다|토끼가 빈자리에 솔방울을 꽂아주고 간다','뽀득|드르륵|푹|쏙|톡|타닥|사락|뽀득|둥|띵|스슥|뿅|폴짝|타다닥|바람|톡'],
+['지휘자의 비밀','작은 음악회 무대','지휘봉만 움직이면 완벽하게 박자가 맞는 특별한 합주.','A가 지휘봉을 들자 B의 두 앞발이 공중에 멈춘다|커튼이 열리고 작은 북이 보인다|A가 정중히 인사한다|B가 북 앞에 앉는다|지휘봉이 왼쪽으로 움직인다|B의 왼발이 북을 친다|봉이 오른쪽을 가리킨다|오른발이 북을 친다|A가 지휘봉으로 원을 그린다|B의 앞발이 바쁘게 움직인다|지휘봉 끝에서 작은 깃털이 삐져나온다|B의 눈동자가 깃털에 고정된다|A가 마지막 음을 위해 봉을 높이 든다|B가 펄쩍 뛰어 깃털을 낚아챈다|A가 빈 지휘봉을 바라본다|B가 깃털을 흔들자 이번엔 A가 북을 친다','정적|사락|박수|툭|휙|둥|휙|둥|휘익|두구두구|뿅|띵|스윽|팡|귀뚜라미|둥']
+];
+const settings=[
+['야시장','노란 천막 밑에서 A가 동전을 세고 B가 종이봉투를 접는다','멀리서 상인들이 천막을 걷기 시작한다','손수레 바퀴'],
+['캠핑장','A가 접이식 의자를 펴고 B가 랜턴을 켠다','텐트 천에 기다란 그림자가 스친다','장작 타는 소리'],
+['기차역','A가 작은 여행 가방을 세우고 B가 표를 확인한다','열차가 지나가며 바닥에 바람이 분다','기적'],
+['미술관','A가 조각상 포즈를 따라 하고 B가 손짓으로 말린다','조명이 바뀌며 조각상 그림자가 길어진다','발소리'],
+['서점','A가 책장 사이에서 까치발을 들고 B가 책을 골라 준다','열어 둔 그림책이 바람에 한 장 넘어간다','책장 소리'],
+['꽃집','A가 리본을 풀고 B가 튤립을 화병에 꽂는다','꽃잎이 발치에 하나씩 떨어진다','리본 소리'],
+['온천 여관','A와 B가 수건을 머리에 얹고 다다미 위에 앉는다','미닫이문 틈새로 김이 흘러든다','물방울'],
+['테니스장','A가 라켓을 내려놓고 B가 땀을 닦는다','노란 공 하나가 코트 가장자리까지 굴러온다','통통'],
+['등대 앞','A가 수평선을 가리키고 B가 망원경을 내린다','파도가 방파제를 때려 물보라를 만든다','파도'],
+['발레 연습실','A가 스트레칭을 하고 B가 거울 앞에서 한 바퀴 돈다','벽면 거울에 두 고양이의 뒷모습이 비친다','피아노'],
+['빨래방','A가 수건을 개고 B가 빈 바구니를 포갠다','건조기가 멈추고 주변이 조용해진다','종료 벨'],
+['루프톱 카페','A가 의자를 빼고 B가 빨대를 꽂는다','바람이 테이블 냅킨을 날려 보낸다','얼음 소리']
+];
+const props=[
+['빨간 털실 뭉치','풀린 실 끝이 길게 늘어진다','돌돌'],['오리 인형','오리 부리에서 작은 소리가 난다','꽥'],['파란 양말','양말 끝에서 솜털 한 올이 삐져나온다','사락'],['종이 왕관','반짝이는 금박 한쪽이 살짝 들린다','바스락'],['미니 탬버린','작은 금속 방울이 울린다','찰랑'],['장난감 문어','말랑한 다리 하나가 흔들린다','말랑'],['분홍 고무공','동그란 표면이 바닥에서 한 번 튀어 오른다','통'],['털모자','꼭대기 방울이 좌우로 흔들린다','휘릭'],['실내화 한 짝','폭신한 밑창이 살짝 접힌다','폭'],['생선 쿠션','바느질한 꼬리 끝이 들썩인다','파닥'],['작은 북','팽팽한 가죽이 미세하게 떨린다','둥'],['토끼 파우치','귀 모양 손잡이 두 개가 삐죽 선다','달칵']
+];
+// Each plot has its own opening, action sequence and reveal.
+const plots=[
+['꼬마 추격전','바닥을 가로질러 혼자 움직이는 @','둘이 뒤를 쫓는다|A가 길을 막는다|@ 뒤로 두 발이 보인다|B가 엎드려 눈높이를 맞춘다|조그만 소라게가 고개를 내민다|A가 빈 조개껍데기를 내민다|소라게가 두 물건 사이에서 고민한다|조개껍데기를 밀어낸다|소라게가 다시 @ 아래에 숨는다|둘이 행진하듯 소라게를 호위한다','타닥|쿵|딱딱|슥|뿅|톡|째깍|데굴|쏙|행진곡'],
+['공중부양','허공에 둥둥 떠 있는 @','A가 허공을 휘젓는다|B가 아래를 들여다본다|@ 바로 위에 가느다란 줄이 반짝인다|둘의 시선이 동시에 올라간다|머리 위에 풍선 다발이 떠 있다|A가 늘어진 줄을 잡는다|B가 A의 허리를 붙든다|둘이 줄을 당겨 바닥에 고정한다|풍선이 빠져나가며 둘의 털을 헝클어뜨린다|@ 옆에 풍선처럼 부푼 두 얼굴','휙|슥|띵|휙|두둥|탁|덥석|끙|푸슈욱|뽕'],
+['한정판','@ 앞에 길게 늘어선 줄','A가 황급히 줄 끝에 선다|B가 앞쪽을 살핀다|A가 동전을 꺼내 쥔다|B가 맨 앞의 펭귄을 톡 건드린다|펭귄이 꼼짝도 않는다|A가 두 번째 펭귄을 살핀다|등 뒤에서 태엽이 반짝인다|B가 태엽 하나를 돌린다|펭귄 장난감들이 일제히 출발한다|둘만 남아 여전히 줄을 서 있다','총총|웅성|짤랑|톡|정적|슥|딩|끼릭|다다다|까악'],
+['진품 감정','돋보기 아래 똑같이 생긴 @ 두 개','A가 왼쪽을 가리킨다|B가 오른쪽을 끌어당긴다|A가 줄자로 폭을 잰다|B가 코를 대고 냄새를 맡는다|오른쪽 물건 모서리에 선이 보인다|B가 선을 따라 발톱을 댄다|납작한 종이 한 장이 들린다|사진 속 복제품이 반으로 접힌다|A가 진짜를 B에게 양보한다|B는 종이 사진을 공으로 뭉쳐 더 신나게 논다','톡|슥|찌익|킁킁|딩|사각|펄럭|접는 소리|툭|우다다'],
+['초소형 이사','@ 옆에 세워진 아주 작은 사다리','A가 사다리 옆에 코를 댄다|B가 조그만 바퀴 자국을 짚는다|장난감 트럭이 후진한다|생쥐 두 마리가 운전석에서 내린다|생쥐들이 @ 둘레에 줄을 두른다|잠시도 움직이지 않는 짐|A가 앞발로 살짝 들어 올린다|B가 트럭 밑에 받침을 넣는다|생쥐가 보답으로 치즈 한 조각을 건넨다|돋보기로 겨우 보이는 치즈를 둘이 정확히 반으로 자른다','킁|슥|삐삐|톡|스륵|끙|번쩍|딱|딩|싹'],
+['사라진 증거','@ 위에 덮인 보라색 마술 천','A가 천을 걷는다|바닥에는 아무것도 없다|B가 박수를 친다|A의 표정이 굳는다|A가 빈 천을 뒤집어 턴다|B가 A의 등 뒤를 가리킨다|천 한쪽이 볼록 튀어나온다|솔기 안쪽에 숨은 큰 주머니|주머니에서 @ 등장|뒤이어 잃어버렸던 수십 개의 양말이 쏟아진다','휙|팡|박수|뚝|펄럭|딩|뽈록|스윽|짠|와르르'],
+['엉뚱한 경매','작은 나무 망치와 빨간 방석 위의 @','A가 망치를 든다|B가 앞발을 든다|A가 신나게 망치를 내린다|B가 고개를 세차게 젓는다|B가 다시 앞발을 흔든다|A가 빨간 방석까지 얹어 준다|B가 귀 옆을 가리킨다|귓가에 작은 나방이 맴돈다|B가 앞발로 나방을 쫓는다|그때마다 방석이 한 장씩 더 쌓인다','딱|슥|땅|도리도리|휙|푹|톡|파르르|휙|땅땅땅'],
+['잠복근무','@ 옆에서 발견된 수상한 검은 꼬리','둘이 바닥에 납작 엎드린다|A가 꼬리를 따라 살금살금 걷는다|B가 반대편을 맡는다|꼬리가 길게 늘어난다|A가 걸음을 멈춘다|꼬리도 멈춘다|B가 작은 조명을 옆으로 민다|꼬리가 옆으로 길어진다|A의 꼬리 그림자였음이 드러난다|B가 발로 만든 새 그림자를 보고 A가 다시 엎드린다','슥|살금|탁|스윽|뚝|정적|드륵|슝|띵|짹짹'],
+['쌍둥이 대소동','거울 한가운데 좌우로 나란한 @ 두 개','A가 유리 앞에서 왼발을 든다|건너편 고양이도 발을 든다|B가 눈을 찡긋한다|건너편도 따라 한다|A가 갑자기 등을 돌린다|건너편은 한 박자 늦는다|B가 유리인 줄 알았던 공간에 발을 뻗는다|반대편에서 다른 앞발이 하이파이브한다|빈 액자 뒤로 닮은 두 고양이가 웃는다|네 마리가 서로 자리를 바꾸고 새 손님을 기다린다','톡|톡|찡긋|뿅|휙|엇박자|스윽|짝|야옹|발소리'],
+['우승 트로피','@ 위로 쏟아지는 금색 종이 꽃가루','A가 출발선을 긋는다|B가 달릴 준비를 한다|작은 깃발이 내려간다|둘이 동시에 출발한다|둘이 나란히 결승선을 지난다|A가 결승선 사진을 펼친다|B가 사진 한구석을 확대한다|달팽이 한 마리가 선 너머에 있다|둘이 달팽이 앞에 @ 상품을 놓는다|달팽이 등껍질 위에 시상대까지 올려 준다','슥|후|삑|타닥|팡|찰칵|딩|정적|톡|팡파르'],
+['선물 포장 실종 사건','빈 선물 상자와 밖에 남은 @','A가 상자에 @ 하나를 넣는다|B가 포장지로 상자를 감싼다|A가 리본을 매려 한다|상자가 아래로 쑥 빠진다|B가 빈 포장지를 내려다본다|A가 상자를 번쩍 든다|바닥이 뚫린 상자가 드러난다|B가 판지로 바닥을 막는다|둘이 완성된 상자를 흐뭇하게 본다|다시 밖에 남겨진 @ 옆에서 둘이 빈 상자 안에 들어가 있다','툭|바스락|스륵|쑥|정적|휙|뻥|탁|딩|골골'],
+['행운의 자리','햇빛 한 줄기를 독차지한 @','A가 @ 옆에 몸을 말고 눕는다|B가 틈을 비집고 들어온다|햇빛이 조금 옆으로 움직인다|둘이 동시에 옆으로 기어간다|햇빛이 다시 반대로 움직인다|A가 눈을 가늘게 뜬다|B가 빛의 출처를 올려다본다|작은 새가 거울을 부리로 기울인다|새가 거울을 둘에게 맞춰 준다|둘이 잠들자 새가 @ 위에 자리를 잡는다','골골|부스럭|슥|사각|슝|딩|휙|짹|반짝|새소리']
+];
+const startDay=Date.UTC(2026,11,21),dayMs=86400000;
+function dayNow(){return Math.max(0,Math.floor((Date.now()+32400000-startDay)/dayMs))}
+function dateName(n){return new Date(startDay+n*dayMs).toISOString().slice(0,10)}
+function trio(day){
+ if(day<0)return originals;
+ if(!day)return launch;
+ return [0,1,2].map(slot=>{
+ let n=(day-1)*3+slot,k=n%12,b=Math.floor(n/12),round=Math.floor(b/144),q=b%12,h=Math.floor(b/12)%12;
+ let [plot,hook,rest,fx]=plots[(k*5+q*7+h*3)%12], [place,intro,aside,noise]=settings[(k*7+q*6+h*3)%12], [item,detail,tone]=props[(k*5+q*7+h*4)%12];
+ let moods=['','새벽 안개','한여름 노을','첫눈 오는 밤','가을 축제','봄비 내리는 오후'];
+ let mood=moods[round%6],label=(mood?mood+' · ':'')+place+'의 '+plot+' — '+item;
+ let beats=[hook,intro,'A가 이상한 낌새를 느끼고 B를 툭 친다',aside,detail,'B가 @ 쪽으로 귀를 쫑긋 세운다',...rest.split('|')];
+ if(round%2)beats=[beats[0],beats[3],beats[1],beats[4],beats[2],beats[5],...beats.slice(6)];
+ let sounds=['두둥',noise,'톡','바람',tone,'띵',...fx.split('|')];if(round%2)sounds=[sounds[0],sounds[3],sounds[1],sounds[4],sounds[2],sounds[5],...sounds.slice(6)];
+ return [label,(mood?mood+'의 ':'')+place,hook.replaceAll('@',item),beats.join('|').replaceAll('@',item),sounds.join('|')]
+ })
+}
+let today=dayNow(),current=today;
+function showDate(d){
+ current=Math.max(-1,Math.min(today,d));stories.splice(0,stories.length,...trio(current));
+ $('story').replaceChildren(...stories.map((s,i)=>new Option(s[0],i)));
+ $('when').value=current<0?'':dateName(current);$('when').max=dateName(today);
+ $('older').disabled=current<0;$('newer').disabled=current===today;
+ $('dailyLabel').textContent=current<0?'기본 이야기 3편':current===today?'오늘의 신작 3편':dateName(current)+' · 3편';
+ $('count').textContent='누적 '+(today*3+6)+'편 · 한국 시간 매일 0시 추가';
+ $('story').onchange()
+}
+$('story').onchange=()=>$('summary').textContent=stories[$('story').value][2];
+$('when').onchange=()=>showDate($('when').value?Math.round(($('when').valueAsNumber-startDay)/dayMs):today);
+function refreshDay(){let d=dayNow();if(d===today)return;let follow=current===today;today=d;if(follow)showDate(d);else{$('when').max=dateName(d);$('count').textContent='누적 '+(d*3+6)+'편 · 한국 시간 매일 0시 추가'}msg('오늘의 새 이야기 3편이 도착했어요')}
+showDate(today);setInterval(refreshDay,10000);window.addEventListener('pageshow',refreshDay);document.addEventListener('visibilitychange',refreshDay);
+
 const angles='극단적 클로즈업|와이드 전경|앞발 디테일|시선 클로즈업|측면 미디엄|오버숄더|정면 투샷|로우 앵글|눈높이 미디엄|매크로|측면 클로즈업|부감|시선 추적|소품 중심 디테일|미디엄 투샷|엔딩 와이드'.split('|'),times=[0,.7,1.6,2.5,3.4,4.3,5.2,6,6.9,7.8,8.7,9.6,10.5,11.4,12.4,13.5,15];
-function make(){if(chosen.length!==2)return msg('고양이 두 마리를 골라 주세요');let s=stories[$('story').value];cur={id:Date.now(),title:s[0],place:s[1],note:$('idea').value,cast:[...chosen],cuts:s[3].split('|').map(t=>t.replaceAll('A',names[chosen[0]]).replaceAll('B',names[chosen[1]]).replaceAll('치킨가','치킨이').replaceAll('치킨와','치킨과')),sounds:s[4].split('|')};render()}
+function make(){if(chosen.length!==2)return msg('고양이 두 마리를 골라 주세요');let s=stories[$('story').value];cur={id:Date.now(),title:s[0],place:s[1],note:$('idea').value,cast:[...chosen],cuts:s[3].split('|').map(t=>t.replaceAll('A',names[chosen[0]]).replaceAll('B',names[chosen[1]]).replaceAll('치킨가','치킨이').replaceAll('치킨와','치킨과').replaceAll('치킨의의','치킨의')),sounds:s[4].split('|')};render()}
 function promptFor(i){return [cur.place,cur.cast.map((c,j)=>(j?'오른쪽 ':'왼쪽 ')+names[c]+'('+looks[c]+')').join(', '),angles[i],cur.cuts[i],cur.note,'세로 9:16 DSLR 실사 사진 한 장. 자연스러운 광원과 털 질감, 기존 레퍼런스 얼굴·체형·눈색·의상 유지. 장면에 필요한 대상만 보이게. 자막, 로고, 사람 손, 중복 캐릭터 제외.'].filter(Boolean).join('. ')}
 function line(i){return String(i+1).padStart(2,'0')+'　'+times[i]+'–'+times[i+1]+'초　·　'+cur.sounds[i]}
 function all(){return [cur.title,...cur.cuts.map((_,i)=>line(i)+'\n'+promptFor(i))].join('\n\n')}
