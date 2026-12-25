@@ -35,6 +35,7 @@ function render(){
 $('profile').style.backgroundImage='url('+photo('a'+p.c+'.webp')+')';$('title').textContent=p.title
 $('meta').innerHTML=icon('clock',16)+'15초 <span>·</span>'+icon('film',16)+'16컷 <span>·</span>'+icon('phone',16)+'9:16 <span>·</span> 실사풍'
 $('notice').textContent=p.imported?'사진 16컷':p.e>=3?'스토리 시안 · 준비된 사진을 사용해요. 상세 보기에서 프롬프트를 복사하거나 16컷을 교체할 수 있어요.':p.e?'사진 8장과 확대 구도로 구성한 16컷':'';if(p.cast?.length>1&&!p.imported)$('notice').textContent=groupName(p.cast)+' · 위에서부터 선택 순서대로 배치한 분할 시안이에요. 프롬프트는 한 장면에 함께 등장하도록 구성했어요.'
+if((p.cast||[p.c]).includes(1)&&!p.imported)$('notice').textContent+=($('notice').textContent?' · ':'')+'설희는 새 기준을 프롬프트에 적용하며, 시안에는 기존 사진을 사용해요.'
 $('grid').className=detail?'':'sel';$('list').className=detail?'sel':'';$('cards').className=detail?'detail':''
 $('cards').innerHTML=(detail?'<div class="row" style="flex-wrap:wrap"><button class="outline" onclick="copyPlan()">16컷 프롬프트 복사</button><button class="outline" onclick="sheet()">16컷 불러오기</button></div>':'')+p.cuts.map((x,i)=>'<div class="card" role="button" tabindex="0" onkeydown="if(event.key===\'Enter\')edit('+i+')" onclick="edit('+i+')">'+frame(x,i,'<span class="num">'+num(i)+'</span><span class="pen">'+icon('pen',15)+'</span><div class="time">'+timing(i)+'</div>')+'<div class="cap"><b>'+esc(x.cap||'자막 없음')+'</b><small>'+icon('sound',15)+esc(x.sfx)+'</small>'+(detail?'<p>'+esc(x.scene)+'</p><small>이미지 프롬프트</small><p class="prompt">'+esc(full(x))+'</p>':'')+'</div></div>').join('')
 }

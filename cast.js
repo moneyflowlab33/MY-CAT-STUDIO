@@ -76,7 +76,9 @@ return w
 async function createWork(w,ids){
 modal.close();$('make').disabled=true
 try{
-let result=await composePhotos(ensemble(w.e===3&&!w.source?direct(w):w,[...ids]))
+let prepared=ensemble(w.e===3&&!w.source?direct(w):w,[...ids])
+if(ids.includes(1))for(let x of prepared.cuts)if(!x.prompt.includes('IMG_4318.jpeg'))x.prompt=looks[1]+'. '+x.prompt
+let result=await composePhotos(prepared)
 p=result;castIds=[...result.cast];cat=castIds[0];remember(w.topic);showResult();toast('15초 제작안과 16컷 시안을 만들었어')
 }catch(e){console.error(e);toast('사진을 불러오지 못했어. 다시 시도해 줘.')}
 finally{$('make').disabled=false}

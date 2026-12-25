@@ -65,7 +65,7 @@ function selectionChanged(auto){
  if(auto&&d&&enabled&&!freeMode&&pageNo===0)delay=setTimeout(()=>runAI(true),1000)
 }
 const localModel='prism-ml/bonsai-image-ternary-4B-mlx-2bit'
-const catTraits=['a fluffy white Persian male with blue eyes and navy knit','a cream Siamese with dark brown mask, blue eyes and ivory cardigan','an orange tabby in a teal polo shirt','a short-legged calico Munchkin in yellow vest','a silver gray tabby in burgundy knit']
+const catTraits=['a fluffy white Persian male with blue eyes and navy knit','a fluffy cream longhaired Siamese with round wide face, large sapphire blue eyes, dark forehead stripes, seal brown mask, dark ears and paws, short plump limbs and fluffy brown tail, black striped athletic tank, black joggers and white sneakers','an orange tabby in a teal polo shirt','a short-legged calico Munchkin in yellow vest','a silver gray tabby in burgundy knit']
 let diffusion,pipe,queue=Promise.resolve()
 async function localShot(d,i,entry){
  if(active!==entry||!enabled)return
